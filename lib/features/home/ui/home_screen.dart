@@ -17,7 +17,7 @@ class HomeScreen extends StatelessWidget {
             fontWeight: FontWeight.bold,
             color: Colors.grey,
           ),
-          
+
         ),
       ),
     );
